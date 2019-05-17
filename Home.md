@@ -5,8 +5,8 @@
 <tr><td>1</td><td>WHSMS Report demonstrating WHS legislative compliance</td><td>Lianne</td><td>100%</td></tr>
 <tr><td>2</td><td>WHSMS Report describing WHS legislative compliance</td><td>Lianne</td><td>100%</td></tr>
 <tr><td>3</td><td>WHSMS Report evaluating WHS legislative compliance</td><td>TBA</td><td>0%</td></tr>
-<tr><td>4</td><td>Audit - style guide followed for BizOps</td><td></td><td></td></tr>
-<tr><td>5</td><td>Audit - ensure all 28 criteria items are met</td><td></td><td></td></tr>
+<tr><td>4</td><td>Audit - style guide followed for BizOps</td><td>TBA</td><td>0%</td></tr>
+<tr><td>5</td><td>Audit - ensure all 28 criteria items are met</td><td>TBA</td><td>0%</td></tr>
 <tr><td>6</td><td>Induction plan template with example and explanatory information</td><td>Lianne</td><td>100%</td></tr>
 <tr><td>7</td><td>Project implementation plan</td><td>Paul</td><td>100%</td></tr>
 <tr><td>8</td><td>Project scope template</td><td>John and Nathan</td><td>100% and 0%</td></tr>
