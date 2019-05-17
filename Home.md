@@ -31,3 +31,8 @@
 <tr><td>10</td><td>Suggested asbestos register</td><td>Lianne</td><td>100%</td></tr>
 <tr><td>11</td><td>Hazardous substances register</td><td>Lianne</td><td>100%</td></tr>
 </table>
+
+## 28 Criteria items
+<table>
+<tr><th>Criteria No.</th><th>Criteria</th><th>Delegated to and source reference location</th><th>Refer to</th></tr>
+</table>
