@@ -1,28 +1,33 @@
 # WHS Assessment breakdown
+## Project Implementation Plan
+<table>
+<tr><th>Task No.</th><th>Task Detail</th><th>Delegated to</th><th>% complete</th></tr>
+<tr><td>1</td><td>WHSMS Report demonstrating WHS legislative compliance</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>2</td><td>WHSMS Report describing WHS legislative compliance</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>3</td><td>WHSMS Report evaluating WHS legislative compliance</td><td>TBA</td><td>0%</td></tr>
+<tr><td>4</td><td>Audit - style guide followed for BizOps</td><td></td><td></td></tr>
+<tr><td>5</td><td>Audit - ensure all 28 criteria items are met</td><td></td><td></td></tr>
+<tr><td>6</td><td>Induction plan template with example and explanatory information</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>7</td><td>Project implementation plan</td><td>Paul</td><td>100%</td></tr>
+<tr><td>8</td><td>Project scope template</td><td>John and Nathan</td><td>100% and 0%</td></tr>
+<tr><td>9</td><td>Risk management plan</td><td>Alex</td><td>0%</td></tr>
+<tr><td>10</td><td>Sample project staff meeting agenda</td><td>George</td><td>0%</td></tr>
+<tr><td>11</td><td>Sample WHS Hazard Identification form completed and cross referenced in report</td><td>Lianne</td><td>0%</td></tr>
+<tr><td>12</td><td>WHS hazard report form template with example and explanatory information</td><td>Lianne</td><td>100%</td></tr>
+</table>
 
-Task	Task	                                                                           Delegated to	      % complete
-1	WHSMS Report demonstrating WHS legislative compliance	                           Lianne	      100%
-2	WHSMS Report describing WHS legislative compliance	                           Lianne	      100%
-3	WHSMS Report evaluating WHS legislative compliance		                   
-4	Style guide followed for BizOps		                                           
-5	All 28 criteria items are met	                                            	   
-6	Induction plan template with example and explanatory information completed         Lianne	      100%
-7	Project implementation plan completed	                                           Paul	              100%
-8	Project scope template completed	                                           John and Nathan     50%
-9	Risk management plan completed	                                                   Alex	
-10	Sample project staff meeting agenda completed	                                   George	
-11	Sample WHS Hazard Identification form completed and cross referenced in report	   Lianne	
-12	WHS hazard report form template with example and explanatory information completed Lianne	      100%
-			
-Additional documents - each to be accompanied with example and explanatory information			
-1	Emergency contacts list	                                                           Lianne	      100%
-2	WHS hazard report from template	                                                   Lianne	      100%
-3	Induction plan template	                                                           Lianne             100%
-4	WHS induction for contractors/visitors		
-5	Detailed WHS induction checklist for contractors	                           Lianne	      100%
-6	WHS training register with examples and explanatory information	Harry	
-7	Risk management plan	                                                           Alex	
-8	WHS hazard inspection procedure	                                                   Lianne	      100%
-9	WHS hazard inspection quick checklist		
-10	Suggested asbestos register	                                                   Lianne	      100%
-11	Hazardous substances register	                                                   Lianne             100%
+**Additional documents - each to be accompanied with example and explanatory information**
+<table>
+<tr><th>Document No.</th><th>Document Detail</th><th>Delegated to</th><th>% complete</th></tr>
+<tr><td>1</td><td>Emergency contacts list</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>2</td><td>WHS hazard report from template</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>3</td><td>Induction plan template</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>4</td><td>WHS induction for contractors/visitors</td><td>TBA</td><td>0%</td></tr>
+<tr><td>5</td><td>Detailed WHS induction checklist for contractors</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>6</td><td>WHS training register with examples and explanatory information</td><td>Harry</td><td>0%</td></tr>
+<tr><td>7</td><td>Risk management plan</td><td>Alex</td><td>0%</td></tr>
+<tr><td>8</td><td>WHS hazard inspection procedure</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>9</td><td>WHS hazard inspection quick checklist</td><td>TBA</td><td>0%</td></tr>
+<tr><td>10</td><td>Suggested asbestos register</td><td>Lianne</td><td>100%</td></tr>
+<tr><td>11</td><td>Hazardous substances register</td><td>Lianne</td><td>100%</td></tr>
+</table>
